@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Decoding VinFast's Shopping Psychology — Infographic Deck</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
     --ink:#171715;
@@ -20,6 +20,7 @@
     --dated-dark:#121312;
     --dated-light-text:#fffdf8;
     --rule:rgba(23,23,21,0.16);
+    --font-display: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html,body{height:100%}
@@ -39,15 +40,9 @@
     pointer-events:none;
   }
   .slide.active{opacity:1;transform:translateY(0);pointer-events:auto}
-  .slide.dark{background:var(--dated-dark);color:var(--dated-light-text)}
-  .slide.dark .kicker{color:var(--champagne)}
-  .slide.dark .lead-rule{background:var(--stone)}
-  .slide.dark .muted{color:#cfc7bb}
-  .slide.dark .muted b{color:var(--dated-light-text)}
-
   /* ---------- TYPOGRAPHY (Projector-ready) ---------- */
   .kicker{
-    font-size:clamp(12px,1.05vw,15px);font-weight:700;letter-spacing:0.26em;
+    font-size:13px;font-weight:700;letter-spacing:0.20em;
     text-transform:uppercase;color:var(--champagne);margin-bottom:clamp(12px,2vh,22px);
   }
   .kicker .slash{
@@ -55,22 +50,22 @@
     transform:rotate(28deg);margin:0 12px -2px;
   }
   h1{
-    font-family:'Cormorant Garamond','Iowan Old Style','Baskerville',serif;
-    font-weight:500;font-size:clamp(48px,5.6vw,90px);line-height:0.98;letter-spacing:-0.03em;
+    font-family:var(--font-display);
+    font-weight:700;font-size:68px;line-height:1.05;letter-spacing:-0.035em;
   }
   h2{
-    font-family:'Cormorant Garamond','Iowan Old Style','Baskerville',serif;
-    font-weight:500;font-size:clamp(36px,4.2vw,66px);line-height:1.04;letter-spacing:-0.025em;
+    font-family:var(--font-display);
+    font-weight:700;font-size:50px;line-height:1.12;letter-spacing:-0.025em;
   }
   .lead-rule{width:40px;height:1px;background:var(--ink);margin:clamp(16px,2.2vh,26px) auto}
   .muted{
-    font-size:clamp(17px,1.5vw,23px);font-weight:500;color:#5c574f;
+    font-size:21px;font-weight:600;color:#5c574f;
     margin-top:clamp(14px,2vh,22px);line-height:1.45;
   }
   .muted b{color:var(--ink);font-weight:700}
 
   .badge{
-    display:inline-block;font-size:clamp(11px,1vw,13px);font-weight:700;
+    display:inline-block;font-size:12px;font-weight:700;
     letter-spacing:0.24em;text-transform:uppercase;color:var(--dated-light-text);
     background:var(--dated-dark);padding:8px 18px;margin-bottom:clamp(14px,2vh,22px);
   }
@@ -81,7 +76,7 @@
     justify-content:center;margin-top:clamp(22px,3.2vh,38px);
   }
   .choice{
-    font-size:clamp(20px,1.9vw,28px);font-weight:600;
+    font-size:23px;font-weight:700;
     border:1.5px solid rgba(23,23,21,0.65);padding:.55em 1.25em;min-width:200px;min-height:62px;
     display:inline-flex;align-items:center;justify-content:center;gap:12px;
     background:transparent;transition:background .22s ease,color .22s ease;
@@ -90,7 +85,7 @@
   .choice svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.8}
 
   .reveal-btn{
-    font-family:'Manrope',sans-serif;font-size:clamp(12px,1.05vw,14px);font-weight:700;
+    font-family:'Manrope',sans-serif;font-size:13px;font-weight:700;
     letter-spacing:0.24em;text-transform:uppercase;background:transparent;color:var(--ink);
     border:1.5px solid rgba(23,23,21,0.75);padding:14px 28px;min-height:52px;cursor:pointer;
     margin-top:clamp(18px,2.4vh,26px);transition:background .2s,color .2s;
@@ -99,7 +94,7 @@
   .reveal-btn.hidden{visibility:hidden;pointer-events:none}
 
   .big-number{
-    font-family:'Cormorant Garamond',serif;font-size:clamp(68px,9vw,150px);font-weight:500;
+    font-family:var(--font-display);font-size:clamp(68px,9vw,150px);font-weight:700;
     line-height:0.9;color:var(--ink);letter-spacing:-0.04em;
     opacity:0;transform:scale(.92);
     transition:opacity .48s cubic-bezier(.2,.8,.2,1), transform .48s cubic-bezier(.2,.8,.2,1);
@@ -128,10 +123,10 @@
   }
   .rm-step{
     border-top:2px solid var(--champagne);padding:14px 10px 6px;text-align:left;
-    background:rgba(255,253,248,0.04);
+    background:var(--card);
   }
-  .rm-step .num{font-family:'Cormorant Garamond',serif;font-size:clamp(24px,2.2vw,34px);color:var(--champagne);line-height:1}
-  .rm-step .title{font-size:clamp(13px,1.15vw,17px);font-weight:600;color:var(--dated-light-text);margin-top:6px;line-height:1.3}
+  .rm-step .num{font-family:var(--font-display);font-size:30px;font-weight:700;color:var(--champagne);line-height:1}
+  .rm-step .title{font-size:16px;font-weight:700;color:var(--ink);margin-top:8px;line-height:1.35}
 
   /* ---------- INFOGRAPHIC: 3-CARD VISUAL GRID ---------- */
   .cards-3{
@@ -153,9 +148,9 @@
   }
   .card.warn .card-icon{background:rgba(158,59,51,0.1);color:var(--accent-neg)}
   .card-icon svg{width:28px;height:28px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-  .card .c-num{font-family:'Cormorant Garamond',serif;font-size:clamp(34px,3.2vw,52px);font-weight:500;color:var(--champagne);line-height:1;margin-bottom:8px}
-  .card .c-title{font-size:clamp(20px,1.8vw,27px);font-weight:700;line-height:1.2;margin-bottom:8px}
-  .card .c-sub{font-size:clamp(14px,1.2vw,18px);color:#5c574f;font-weight:500;line-height:1.4}
+  .card .c-num{font-family:var(--font-display);font-size:48px;font-weight:700;color:var(--champagne);line-height:1;margin-bottom:8px}
+  .card .c-title{font-size:24px;font-weight:700;line-height:1.25;margin-bottom:8px}
+  .card .c-sub{font-size:17px;color:#5c574f;font-weight:600;line-height:1.45}
 
   /* ---------- INFOGRAPHIC: MAPPING ROWS (Fear -> Solution) ---------- */
   .map-grid{
@@ -167,11 +162,11 @@
     background:var(--card);border:1px solid var(--rule);padding:clamp(14px,1.8vh,22px) clamp(18px,2.4vw,30px);
     text-align:left;
   }
-  .map-left{font-size:clamp(18px,1.6vw,24px);font-weight:600;color:#6b6258}
+  .map-left{font-size:22px;font-weight:700;color:#6b6258}
   .map-arrow{font-size:clamp(22px,2vw,30px);color:var(--champagne);font-weight:700}
   .map-right{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
-  .map-right .big{font-family:'Cormorant Garamond',serif;font-size:clamp(32px,3vw,46px);font-weight:600;color:var(--ink);line-height:1}
-  .map-right .desc{font-size:clamp(16px,1.4vw,21px);font-weight:600;color:var(--accent-pos)}
+  .map-right .big{font-family:var(--font-display);font-size:42px;font-weight:700;color:var(--ink);line-height:1}
+  .map-right .desc{font-size:19px;font-weight:700;color:var(--accent-pos)}
 
   /* ---------- INFOGRAPHIC: DUAL FORCE SPLIT (Bandwagon vs Self-Image) ---------- */
   .split-2{
@@ -194,10 +189,10 @@
   .split-box.pos .split-tag{color:var(--accent-pos)}
   .split-box.neg .split-tag{color:var(--accent-neg)}
   .split-box.gold-vs .split-tag{color:var(--champagne)}
-  .split-title{font-family:'Cormorant Garamond',serif;font-size:clamp(30px,3vw,46px);font-weight:600;line-height:1.05;margin-bottom:14px}
-  .split-desc{font-size:clamp(16px,1.45vw,22px);font-weight:500;color:#4a463f;line-height:1.45}
+  .split-title{font-family:var(--font-display);font-size:42px;font-weight:700;line-height:1.12;margin-bottom:14px}
+  .split-desc{font-size:20px;font-weight:600;color:#4a463f;line-height:1.45}
   .split-bullets{list-style:none;display:flex;flex-direction:column;gap:12px;margin-top:10px}
-  .split-bullets li{font-size:clamp(17px,1.5vw,22px);font-weight:600;padding-left:20px;position:relative;line-height:1.35}
+  .split-bullets li{font-size:20px;font-weight:700;padding-left:20px;position:relative;line-height:1.35}
   .split-bullets li::before{content:"—";position:absolute;left:0;color:var(--champagne)}
 
   /* ---------- INFOGRAPHIC: PRICE ANCHOR BAR CHART (Slide 13) ---------- */
@@ -206,17 +201,17 @@
     display:flex;flex-direction:column;gap:clamp(18px,2.6vh,28px);text-align:left;
   }
   .bar-item{display:flex;flex-direction:column;gap:8px}
-  .bar-label{display:flex;justify-content:space-between;font-size:clamp(16px,1.45vw,21px);font-weight:700}
-  .bar-track{width:100%;height:clamp(42px,5.2vh,58px);background:var(--ivory);border:1px solid var(--rule);position:relative;overflow:hidden}
-  .bar-fill{height:100%;display:flex;align-items:center;padding:0 18px;font-weight:700;font-size:clamp(15px,1.3vw,19px);color:var(--dated-light-text)}
+  .bar-label{display:flex;justify-content:space-between;font-size:19px;font-weight:700}
+  .bar-track{width:100%;height:clamp(56px,6.5vh,72px);background:var(--ivory);border:1px solid var(--rule);position:relative;overflow:hidden}
+  .bar-fill{height:100%;display:flex;align-items:center;padding:0 18px;font-weight:700;font-size:17px;color:var(--dated-light-text)}
   .bar-fill.gsm{width:85%;background:var(--champagne)}
   .bar-fill.retail{width:100%;background:var(--ink)}
   .bar-gap{
     position:absolute;right:0;top:0;bottom:0;width:15%;
-    background:repeating-linear-gradient(45deg,rgba(158,59,51,0.16),rgba(158,59,51,0.16) 8px,rgba(158,59,51,0.06) 8px,rgba(158,59,51,0.06) 16px);
-    border-left:2px dashed var(--accent-neg);
+    background:repeating-linear-gradient(45deg,rgba(158,59,51,0.3),rgba(158,59,51,0.3) 8px,rgba(158,59,51,0.12) 8px,rgba(158,59,51,0.12) 16px);
+    border-left:3px dashed var(--accent-neg);
     display:flex;align-items:center;justify-content:center;
-    font-size:clamp(13px,1.15vw,16px);font-weight:700;color:var(--accent-neg);
+    padding:4px;font-size:18px;font-weight:800;color:var(--accent-neg);line-height:1.1;text-align:center;
   }
 
   /* ---------- INFOGRAPHIC: FLOW DIAGRAM (Slide 16 & 19) ---------- */
@@ -228,10 +223,9 @@
     flex:1;min-width:220px;padding:clamp(20px,2.4vw,32px);
     border:1px solid var(--rule);background:var(--card);text-align:center;
   }
-  .slide.dark .flow-node{background:rgba(255,253,248,0.06);border-color:rgba(255,253,248,0.22)}
-  .flow-node .f-kicker{font-size:clamp(11px,1vw,13px);font-weight:700;letter-spacing:0.22em;text-transform:uppercase;color:var(--champagne);margin-bottom:10px}
-  .flow-node .f-main{font-family:'Cormorant Garamond',serif;font-size:clamp(30px,2.8vw,44px);font-weight:600;line-height:1.1}
-  .flow-node .f-sub{font-size:clamp(14px,1.25vw,18px);margin-top:8px;opacity:0.78}
+  .flow-node .f-kicker{font-size:12px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--champagne);margin-bottom:10px}
+  .flow-node .f-main{font-family:var(--font-display);font-size:40px;font-weight:700;line-height:1.12}
+  .flow-node .f-sub{font-size:17px;font-weight:600;margin-top:8px;opacity:0.78}
   .flow-arrow{font-size:clamp(26px,2.6vw,40px);color:var(--champagne);font-weight:500}
 
   /* ---------- NAV & NOTES ---------- */
@@ -245,7 +239,6 @@
     display:inline-flex;align-items:center;justify-content:center;cursor:pointer;
     transition:background .2s ease,color .2s ease;
   }
-  .slide.dark ~ .nav button{color:var(--dated-light-text);border-color:rgba(255,253,248,0.45)}
   .nav button:hover:not(:disabled){background:var(--ink);color:var(--dated-light-text)}
   .nav button:disabled{opacity:.28;cursor:not-allowed}
 
@@ -263,583 +256,593 @@
     color:var(--champagne);margin-bottom:12px;display:flex;justify-content:space-between;align-items:center;
   }
   .notes .n-time{font-size:11px;letter-spacing:0.16em;color:#8a8278}
-  .notes .n-body{font-size:clamp(14px,1.25vw,17px);line-height:1.72;max-width:1120px}
+  .notes .n-body{font-size:16px;line-height:1.65;max-width:1120px}
   .notes .n-body p{margin-bottom:10px}
   .notes .n-body strong{color:var(--ink);font-weight:700}
   .notes .n-body .stage{color:var(--champagne);font-weight:700;font-size:.92em}
 
   .notes-toggle{
-    position:absolute;bottom:20px;left:50%;transform:translateX(-50%);
-    font-family:'Manrope',sans-serif;font-size:10px;font-weight:700;
-    letter-spacing:0.22em;text-transform:uppercase;
-    background:transparent;color:#8a8278;border:1px solid var(--rule);
-    padding:7px 14px;cursor:pointer;z-index:30;opacity:0.5;
-    transition:opacity .2s,background .2s,color .2s;
+    display:none;
   }
   .notes-toggle:hover,.notes-toggle.on{opacity:1;background:var(--ink);color:var(--dated-light-text)}
+
+  @media (max-width:1500px), (max-height:800px){
+    h1{font-size:58px}
+    h2{font-size:44px}
+    .muted{font-size:19px}
+    .choice{font-size:20px;min-height:56px}
+    .card .c-title{font-size:22px}
+    .card .c-sub{font-size:16px}
+    .split-title{font-size:36px}
+    .split-desc,.split-bullets li{font-size:18px}
+    .map-left{font-size:20px}
+    .map-right .big{font-size:38px}
+    .map-right .desc{font-size:17px}
+  }
 </style>
 </head>
 <body>
 <div class="deck" id="deck">
 
-<!-- ==================== 01 · MỞ MÀN ==================== -->
+<!-- ==================== 01 · OPENING ==================== -->
 <section class="slide active">
-  <div class="kicker">Lead-in <span class="slash"></span> Hai vòng chơi</div>
-  <h1>Hỏi &amp; Đáp<br>Không ai ngồi im</h1>
+  <div class="kicker">Lead-in <span class="slash"></span> Two Rounds</div>
+  <h1>Quick Questions<br>Everyone Joins In</h1>
   <div class="lead-rule"></div>
-  <p class="muted">Vòng Nháp — làm nóng　·　Vòng Thật — lấy điểm cộng</p>
+  <p class="muted">Practice Round — warm up　·　Challenge Round — earn points</p>
 </section>
 <div class="notes" data-notes>
-  <div class="n-head"><span>01 · TV1 (MC) — Mở màn</span><span class="n-time">~30 giây</span></div>
+  <div class="n-head"><span>01 · TV1 (Host) — Opening</span><span class="n-time">~30 seconds</span></div>
   <div class="n-body">
-    <p><span class="stage">[MC đứng giữa, giọng hào hứng, không cầm giấy]</span></p>
-    <p>"Chào cả lớp! Trước khi vào bài, mình có <strong>hai vòng chơi</strong> — một vòng nháp, một vòng thật lấy điểm cộng. Luật rất đơn giản: <strong>mình hỏi — các bạn trả lời, không ai được ngồi im.</strong> Ai trả lời đúng và có lý do sẽ được ghi điểm. Sẵn sàng chưa ạ?"</p>
-    <p><span class="stage">[Nếu lớp im lặng → "Mình chưa nghe thấy gì hết, sẵn sàng chưa nào?" → buộc cả lớp đáp.]</span></p>
+    <p><span class="stage">[The host stands in the middle, sounds excited, and does not hold notes.]</span></p>
+    <p>"Hello, everyone! Before we begin, we have <strong>two rounds</strong> — a practice round and a challenge round for bonus points. The rules are simple: <strong>I ask, you answer, and nobody stays quiet.</strong> Give the right answer and a reason to earn a point. Are you ready?"</p>
+    <p><span class="stage">[If the class is quiet: "I can't hear you! Are you ready?" Encourage everyone to answer.]</span></p>
   </div>
 </div>
 
-<!-- ==================== 02 · NHÁP ==================== -->
+<!-- ==================== 02 · PRACTICE ROUND ==================== -->
 <section class="slide">
-  <div class="badge">Vòng Nháp · Không tính điểm</div>
-  <h2>Đây là xe của hãng nào?</h2>
+  <div class="badge">Practice Round · No points</div>
+  <h2>Which brand is this car from?</h2>
   <div class="car-wrap">
     <div class="car-frame">
       <div class="logo-mask">? ? ?</div>
       <img class="car-img"
         src="https://vinfastev.com.vn/wp-content/uploads/2026/01/vinfast-vf3-mau-xam-22126.png"
-        alt="Xe điện mini – đoán hãng"
+        alt="Small electric car – guess the brand"
         referrerpolicy="no-referrer"
-        onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=\'padding:4rem;text-align:center;color:#8a8278;font-size:13px;letter-spacing:0.24em;text-transform:uppercase\'>Chèn ảnh VF3 đã cắt cận &amp; che logo</div>'">
+        onerror="this.style.display='none'; this.parentElement.innerHTML='<div style=\'padding:4rem;text-align:center;color:#8a8278;font-size:13px;letter-spacing:0.24em;text-transform:uppercase\'>Add a close-up VF3 image with the logo covered</div>'">
     </div>
   </div>
-  <p class="car-caption">Ảnh đen trắng · Đã che logo</p>
-  <p class="muted">Mỗi bạn chỉ nói <b>một từ</b></p>
+  <p class="car-caption">Black-and-white image · Logo covered</p>
+  <p class="muted">Say <b>one word</b> only</p>
 </section>
 <div class="notes" data-notes>
-  <div class="n-head"><span>02 · TV1 (MC) — Vòng Nháp</span><span class="n-time">~45 giây</span></div>
+  <div class="n-head"><span>02 · TV1 (Host) — Practice Round</span><span class="n-time">~45 seconds</span></div>
   <div class="n-body">
-    <p>"Đây là <strong>vòng nháp</strong> — chơi cho vui, không tính điểm. Nhìn chiếc xe đen trắng đã che logo này: <strong>đây là xe của hãng nào?</strong> Mỗi bạn chỉ được nói <strong>một từ</strong> thôi. Ai biết giơ tay!"</p>
-    <p><span class="stage">[Đếm 5 giây. Nếu ít người giơ → gọi tên ngẫu nhiên: "Bạn [X] ơi, bạn đoán hãng nào?"]</span></p>
-    <p>"Đáp án là <strong>VinFast</strong> — mẫu VF3. Vòng này dễ đúng không? Nhưng vòng thật phía sau sẽ khó hơn nhiều. Bắt đầu nhé!"</p>
+    <p>"This is the <strong>practice round</strong> — just for fun, with no points. Look at this black-and-white car with its logo covered: <strong>which brand is it?</strong> You can say <strong>one word</strong> only. Raise your hand if you know!"</p>
+    <p><span class="stage">[Wait five seconds. If only a few people raise their hands, choose someone: "What brand do you think it is, [name]?"]</span></p>
+    <p>"The answer is <strong>VinFast</strong> — the VF3 model. That was easy, right? The challenge round will be much harder. Let's begin!"</p>
   </div>
 </div>
 
-<!-- ==================== 03 · CÂU 1 ==================== -->
+<!-- ==================== 03 · QUESTION 1 ==================== -->
 <section class="slide">
-  <div class="kicker">Vòng Thật <span class="slash"></span> Câu 01</div>
-  <h2>Chiếc xe này giá bao nhiêu?</h2>
+  <div class="kicker">Challenge Round <span class="slash"></span> Question 01</div>
+  <h2>How much does this car cost?</h2>
   <div class="choices">
-    <div class="choice">A. Dưới 200 triệu</div>
-    <div class="choice">B. 200–300 triệu</div>
-    <div class="choice">C. Trên 300 triệu</div>
+    <div class="choice">A. Under VND 200 million</div>
+    <div class="choice">B. VND 200–300 million</div>
+    <div class="choice">C. Over VND 300 million</div>
   </div>
-  <p class="muted">Giơ tay chọn　·　Đúng + lý do = 1 điểm</p>
+  <p class="muted">Raise your hand　·　Correct answer + reason = 1 point</p>
 </section>
 <div class="notes" data-notes>
-  <div class="n-head"><span>03 · TV1 (MC) — Câu 1: Đoán giá</span><span class="n-time">~1 phút</span></div>
+  <div class="n-head"><span>03 · TV1 (Host) — Question 1: Guess the price</span><span class="n-time">~1 minute</span></div>
   <div class="n-body">
-    <p>"Vòng thật có 4 câu. Trả lời đúng và nêu được 1 lý do = 1 điểm. Sai không bị trừ."</p>
-    <p>"Câu 1: Chiếc VF3 này <strong>giá bao nhiêu</strong>? A dưới 200 triệu, B từ 200 đến 300 triệu, hay C trên 300 triệu? Giơ tay nào!"</p>
-    <p><span class="stage">[Gọi 3–4 bạn. Nếu không đủ người giơ → gọi tên ngẫu nhiên.]</span></p>
-    <p>"Đáp án là <strong>B — khoảng 200 đến 300 triệu</strong>. Bạn nào chọn B nói cho mình 1 lý do: vì sao một chiếc ô tô lại có mức giá mềm như vậy?"</p>
-    <p><span class="stage">[Support ghi điểm cho người đúng + có lý do.]</span></p>
-    <p>"Rất tốt! Ô tô mà giá chỉ ngang một chiếc xe máy phân khối lớn. Sang câu 2."</p>
+    <p>"There are four questions in the challenge round. A correct answer with one reason earns one point. There is no penalty for a wrong answer."</p>
+    <p>"Question 1: <strong>How much does this VF3 cost</strong>? A, under VND 200 million; B, VND 200 to 300 million; or C, over VND 300 million? Raise your hand!"</p>
+    <p><span class="stage">[Ask three or four students. If not enough hands go up, choose students.]</span></p>
+    <p>"The answer is <strong>B — around VND 200 to 300 million</strong>. If you chose B, give me one reason: why is this car so affordable?"</p>
+    <p><span class="stage">[The assistant gives points to students with a correct answer and a reason.]</span></p>
+    <p>"Great! The car costs about as much as a large motorbike. Now, question 2."</p>
   </div>
 </div>
 
-<!-- ==================== 04 · CÂU 2 ==================== -->
+<!-- ==================== 04 · QUESTION 2 ==================== -->
 <section class="slide">
-  <div class="kicker">Vòng Thật <span class="slash"></span> Câu 02</div>
-  <h1>Có 250 triệu,<br>bạn chọn gì?</h1>
+  <div class="kicker">Challenge Round <span class="slash"></span> Question 02</div>
+  <h1>With VND 250 million,<br>what would you choose?</h1>
   <div class="choices">
     <div class="choice">
       <svg viewBox="0 0 24 24"><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/><path d="M15 6h3l2 5h-5l-3-5H8"/><path d="M5.5 17.5L10 11h5"/></svg>
-      A. Xe máy cao cấp
+      A. A premium motorbike
     </div>
     <div class="choice">
       <svg viewBox="0 0 24 24"><path d="M5 17h14v-5l-2-4H7l-2 4v5z"/><circle cx="7.5" cy="17.5" r="2"/><circle cx="16.5" cy="17.5" r="2"/></svg>
-      B. Ô tô mini
+      B. A small car
     </div>
   </div>
-  <p class="muted">Giơ tay　·　Nêu 1 lý do trong 10 giây</p>
+  <p class="muted">Raise your hand　·　Give one reason in 10 seconds</p>
 </section>
 <div class="notes" data-notes>
-  <div class="n-head"><span>04 · TV1 (MC) — Câu 2: Ngân sách</span><span class="n-time">~1 phút</span></div>
+  <div class="n-head"><span>04 · TV1 (Host) — Question 2: Budget</span><span class="n-time">~1 minute</span></div>
   <div class="n-body">
-    <p>"Câu 2: Giả sử sinh viên ra trường, tích góp được <strong>250 triệu</strong>. Bạn chọn <strong>A — xe máy cao cấp</strong> (dư tiền để dành) hay <strong>B — ô tô mini</strong>? Giơ tay và nói 1 lý do trong 10 giây!"</p>
-    <p><span class="stage">[Gọi 2–3 bạn chọn cả A và B để tạo tương phản.]</span></p>
-    <p>"Cùng một số tiền, người chọn xe máy, người chọn ô tô. Vậy điều gì khiến chúng ta đổi ý ngay lập tức? Sang câu 3."</p>
+    <p>"Question 2: Imagine you have just graduated and saved <strong>VND 250 million</strong>. Would you choose <strong>A — a premium motorbike</strong> and save the rest, or <strong>B — a small car</strong>? Raise your hand and give one reason in 10 seconds!"</p>
+    <p><span class="stage">[Ask two or three students from both groups to create a contrast.]</span></p>
+    <p>"With the same budget, some people choose a motorbike while others choose a car. What might make us change our minds? Let's move to question 3."</p>
   </div>
 </div>
 
-<!-- ==================== 05 · CÂU 3 ==================== -->
+<!-- ==================== 05 · QUESTION 3 ==================== -->
 <section class="slide">
-  <div class="kicker">Vòng Thật <span class="slash"></span> Câu 03</div>
+  <div class="kicker">Challenge Round <span class="slash"></span> Question 03</div>
   <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:14px;color:var(--champagne)">
     <path d="M16 13v8M8 13v8M12 15v8M20 16.58A5 5 0 0 0 18 7h-1.26A8 8 0 1 0 4 15.25"/>
   </svg>
-  <h2>Trời mưa ngập, bạn có đổi ý?</h2>
+  <h2>It is raining and the road is flooded. Would you change your mind?</h2>
   <div class="choices">
-    <div class="choice">A. Vẫn giữ nguyên</div>
-    <div class="choice">B. Đổi sang ô tô</div>
+    <div class="choice">A. Keep my choice</div>
+    <div class="choice">B. Choose a car instead</div>
   </div>
-  <p class="muted">Giơ tay　·　Kèm 1 lý do</p>
+  <p class="muted">Raise your hand　·　Give one reason</p>
 </section>
 <div class="notes" data-notes>
-  <div class="n-head"><span>05 · TV1 (MC) — Câu 3: Trời mưa</span><span class="n-time">~1 phút</span></div>
+  <div class="n-head"><span>05 · TV1 (Host) — Question 3: Rainy weather</span><span class="n-time">~1 minute</span></div>
   <div class="n-body">
-    <p>"Câu 3: Đang đi làm về thì <strong>trời mưa to, đường ngập</strong>. Bạn nào lúc nãy chọn xe máy: vẫn giữ nguyên hay đổi sang ô tô? Giơ tay kèm 1 lý do!"</p>
-    <p><span class="stage">[Gọi 1–2 bạn đổi ý: "Bạn [X] đổi ý vì sao?"]</span></p>
-    <p>"Khi trời mưa, <strong>cảm xúc và nhu cầu an toàn</strong> lập tức lấn át bảng tính chi phí. Đó là tâm lý, không phải thông số kỹ thuật."</p>
+    <p>"Question 3: You are driving home from work when it starts to <strong>rain heavily and the road floods</strong>. If you chose a motorbike earlier, would you keep your choice or switch to a car? Raise your hand and give one reason!"</p>
+    <p><span class="stage">[Ask one or two students who changed their minds: "Why did you change your mind?"]</span></p>
+    <p>"In heavy rain, <strong>our feelings and need for safety</strong> can quickly become more important than cost calculations. That is psychology, not a technical feature."</p>
   </div>
 </div>
 
-<!-- ==================== 06 · CÂU 4 ==================== -->
+<!-- ==================== 06 · QUESTION 4 ==================== -->
 <section class="slide">
-  <div class="kicker">Vòng Thật <span class="slash"></span> Câu 04</div>
-  <h2>Tầm giá đó có nhiều hãng.<br>Vì sao chọn VinFast?</h2>
+  <div class="kicker">Challenge Round <span class="slash"></span> Question 04</div>
+  <h2>Many brands are in this price range.<br>Why choose VinFast?</h2>
   <div class="choices">
-    <div class="choice">A. Giá &amp; Trạm sạc</div>
-    <div class="choice">B. Thời thượng &amp; Tự hào</div>
+    <div class="choice">A. Price &amp; charging stations</div>
+    <div class="choice">B. Style &amp; national pride</div>
   </div>
-  <p class="muted">Giơ tay　·　Nêu 1 câu lý do</p>
+  <p class="muted">Raise your hand　·　Give one reason</p>
 </section>
 <div class="notes" data-notes>
-  <div class="n-head"><span>06 · TV1 (MC) — Câu 4: Vì sao chọn Vin</span><span class="n-time">~1 phút</span></div>
+  <div class="n-head"><span>06 · TV1 (Host) — Question 4: Why VinFast?</span><span class="n-time">~1 minute</span></div>
   <div class="n-body">
-    <p>"Câu 4 — câu cuối: Trong tầm giá 200–300 triệu có xe cũ, có xe Trung Quốc. Nếu chọn VinFast, bạn chọn vì <strong>A — giá tốt, dễ sạc</strong> hay <strong>B — thời thượng, sành điệu, ủng hộ hàng Việt</strong>? Giơ tay nào!"</p>
-    <p><span class="stage">[Gọi 2 bạn nêu lý do ngắn gọn.]</span></p>
+    <p>"Question 4 — the last one: In the VND 200 to 300 million price range, you can find used cars and Chinese brands. If you choose VinFast, is it because of <strong>A — a good price and easy charging</strong> or <strong>B — its modern style and the chance to support a Vietnamese brand</strong>? Raise your hand!"</p>
+    <p><span class="stage">[Ask two students to give a short reason.]</span></p>
   </div>
 </div>
 
-<!-- ==================== 07 · CHỐT TOPIC + ROADMAP ==================== -->
-<section class="slide dark">
+<!-- ==================== 07 · TOPIC INTRODUCTION + ROADMAP ==================== -->
+<section class="slide">
   <div class="kicker">Decoding VinFast's</div>
   <h1>Shopping Psychology</h1>
-  <p class="muted">Cảm xúc thúc đẩy mua xe điện — và nơi nó phản tác dụng</p>
+  <p class="muted">How emotions encourage people to buy electric cars — and when they backfire</p>
   <div class="roadmap">
-    <div class="rm-step"><div class="num">01</div><div class="title">Đánh tan nỗi sợ</div></div>
-    <div class="rm-step"><div class="num">02</div><div class="title">Dao hai lưỡi GSM</div></div>
+    <div class="rm-step"><div class="num">01</div><div class="title">Reducing customer fears</div></div>
+    <div class="rm-step"><div class="num">02</div><div class="title">GSM: a double-edged sword</div></div>
     <div class="rm-step"><div class="num">03</div><div class="title">VinFast vs BYD</div></div>
-    <div class="rm-step"><div class="num">04</div><div class="title">Khi phản tác dụng</div></div>
-    <div class="rm-step"><div class="num">05</div><div class="title">Bài học quản trị</div></div>
+    <div class="rm-step"><div class="num">04</div><div class="title">When strategies backfire</div></div>
+    <div class="rm-step"><div class="num">05</div><div class="title">Management lessons</div></div>
   </div>
 </section>
 <div class="notes" data-notes>
-  <div class="n-head"><span>07 · TV1 (MC) — Chốt Lead-in &amp; chuyển TV2</span><span class="n-time">~40 giây</span></div>
+  <div class="n-head"><span>07 · TV1 (Host) — Lead-in summary &amp; handover to TV2</span><span class="n-time">~40 seconds</span></div>
   <div class="n-body">
-    <p>"Cảm ơn cả lớp! Vừa rồi các bạn đã làm đúng một việc mà hàng nghìn người mua xe VinFast đang làm: <strong>cân đo giữa túi tiền và cảm xúc</strong>. Lúc bình thường thì tính toán thiệt hơn, nhưng cứ nghĩ đến trời mưa ngập, hay cảm giác lái chiếc xe thương hiệu Việt ra đường là lại muốn xuống tiền."</p>
-    <p>"Đó chính là <strong>Shopping Psychology — Tâm lý học mua sắm</strong>. Hôm nay, nhóm mình gồm 6 thành viên sẽ giải mã 5 phần trên màn hình: cách VinFast dùng tâm lý để thuyết phục người Việt mua xe điện, và cả những lúc chiêu thức đó <strong>phản tác dụng</strong>."</p>
-    <p><span class="stage">[Chỉ tay về phía TV2]</span> "Mời bạn <strong>[TV2]</strong> mở đầu Phần 1!"</p>
+    <p>"Thank you, everyone! You have just done what thousands of VinFast customers do: <strong>weigh our budget against our feelings</strong>. In normal situations, we think carefully about costs. But when we imagine driving in a flood or feel proud to drive a Vietnamese car, we may want to buy one."</p>
+    <p>"That is <strong>shopping psychology</strong>. Today, our team of seven will explore the five points on the screen: how VinFast uses psychology to persuade Vietnamese people to buy electric cars, and when these strategies <strong>can backfire</strong>. We will also have a discussion and answer your questions."</p>
+    <p><span class="stage">[Point to TV2]</span> "Now, I invite <strong>[TV2]</strong> to begin Part 1!"</p>
   </div>
 </div>
 
-<!-- ==================== 08 · PHẦN 1A: 3-CARD INFOGRAPHIC ==================== -->
+<!-- ==================== 08 · PART 1A: THREE-CARD INFOGRAPHIC ==================== -->
 <section class="slide">
-  <div class="kicker">Phần 01 <span class="slash"></span> Nỗi sợ khi mua xe điện</div>
-  <h2>3 rào cản tâm lý lớn nhất</h2>
+  <div class="kicker">Part 01 <span class="slash"></span> Fears about buying an electric car</div>
+  <h2>Three major psychological barriers</h2>
   <div class="cards-3">
     <div class="card warn">
       <div class="card-icon">
         <svg viewBox="0 0 24 24"><rect x="2" y="7" width="16" height="10" rx="2"/><line x1="22" y1="11" x2="22" y2="13"/><line x1="6" y1="10" x2="6" y2="14"/></svg>
       </div>
-      <div class="c-title">Sợ hết pin</div>
-      <div class="c-sub">Đi xa lo nằm đường<br>(Range anxiety)</div>
+      <div class="c-title">Fear of running out of battery</div>
+      <div class="c-sub">Worry about being stranded on a long trip<br>(Range anxiety)</div>
     </div>
     <div class="card warn">
       <div class="card-icon">
         <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
       </div>
-      <div class="c-title">Sợ thiếu trạm</div>
-      <div class="c-sub">Về quê, đi tỉnh khó sạc<br>(Infrastructure anxiety)</div>
+      <div class="c-title">Fear of too few charging stations</div>
+      <div class="c-sub">Worry about charging outside major cities<br>(Charging-infrastructure anxiety)</div>
     </div>
     <div class="card warn">
       <div class="card-icon">
         <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
       </div>
-      <div class="c-title">Sợ hãng mới</div>
-      <div class="c-sub">Lo hỏng vặt, mất giá<br>(Trust anxiety)</div>
+      <div class="c-title">Fear of choosing a new brand</div>
+      <div class="c-sub">Worry about repairs and resale value<br>(Trust concerns)</div>
     </div>
   </div>
 </section>
 <div class="notes" data-notes>
-  <div class="n-head"><span>08 · TV2 — Ba nỗi sợ</span><span class="n-time">~45 giây</span></div>
+  <div class="n-head"><span>08 · TV2 — Three customer fears</span><span class="n-time">~45 seconds</span></div>
   <div class="n-body">
-    <p><span class="stage">[Chỉ lần lượt 3 thẻ trên màn hình để làm điểm tựa nói]</span></p>
-    <p>"Hãy thử đặt mình vào vị trí một người lần đầu muốn mua ô tô điện. Trong đầu các bạn chắc chắn sẽ nhảy ra <strong>3 nỗi sợ lớn nhất</strong>."</p>
-    <p>"Thứ nhất: đang đi chơi xa mà <strong>hết pin giữa đường</strong> thì sao? Thứ hai: về quê hay đi tỉnh <strong>lấy đâu ra chỗ cắm sạc</strong>? Thứ ba: một <strong>hãng xe điện còn khá mới</strong>, liệu đi 2–3 năm có hỏng vặt không?"</p>
-    <p>"Nếu là các hãng khác, họ sẽ mang bảng thông số ra để cãi. Nhưng VinFast không làm vậy. Trước khi nói cách họ làm, đố cả lớp một con số..."</p>
+    <p><span class="stage">[Point to each of the three cards as you speak.]</span></p>
+    <p>"Imagine you are buying an electric car for the first time. You may have <strong>three main concerns</strong>."</p>
+    <p>"First, what if you <strong>run out of battery on a long trip</strong>? Second, where can you <strong>charge the car outside the city</strong>? Third, this is a <strong>relatively new car brand</strong> — could the car have problems after two or three years?"</p>
+    <p>"Other brands might answer these concerns with technical facts. VinFast takes a different approach. Before I explain it, let me ask you to guess a number..."</p>
   </div>
 </div>
 
-<!-- ==================== 09 · TƯƠNG TÁC TV2 ==================== -->
+<!-- ==================== 09 · TV2 INTERACTION ==================== -->
 <section class="slide">
-  <div class="kicker">Phần 01 <span class="slash"></span> Đoán số liệu</div>
-  <h2>VinFast quy hoạch bao nhiêu cổng sạc?</h2>
+  <div class="kicker">Part 01 <span class="slash"></span> Guess the number</div>
+  <h2>How many charging points has VinFast planned?</h2>
   <div class="choices">
     <div class="choice">15.000</div>
     <div class="choice">50.000</div>
     <div class="choice">150.000</div>
   </div>
-  <button class="reveal-btn" onclick="reveal(this)">Công bố đáp án</button>
-  <div class="big-number" data-reveal>150.000<span class="unit">cổng sạc</span></div>
+  <button class="reveal-btn" onclick="reveal(this)">Reveal the answer</button>
+  <div class="big-number" data-reveal>150,000<span class="unit">charging points</span></div>
 </section>
 <div class="notes" data-notes>
-  <div class="n-head"><span>09 · TV2 — Tương tác cổng sạc</span><span class="n-time">~25 giây</span></div>
+  <div class="n-head"><span>09 · TV2 — Charging network question</span><span class="n-time">~25 seconds</span></div>
   <div class="n-body">
-    <p>"Theo các bạn, mạng lưới V-Green của VinFast đang quy hoạch khoảng bao nhiêu cổng sạc trên toàn quốc? 15.000, 50.000 hay 150.000? Giơ tay đoán nhanh nào!"</p>
-    <p><span class="stage">[Gọi 2 bạn đoán → bấm nút Công bố đáp án]</span></p>
-    <p>"Chính xác là <strong>150.000 cổng sạc</strong>. Và đây là cách họ biến nỗi sợ thành cảm giác an tâm."</p>
+    <p>"How many charging points do you think VinFast's V-Green network plans to provide across the country? 15,000, 50,000, or 150,000? Raise your hand and guess!"</p>
+    <p><span class="stage">[Ask two students to guess, then click "Reveal the answer".]</span></p>
+    <p>"The answer is <strong>150,000 charging points</strong>. This is one way the company tries to replace fear with a sense of security."</p>
   </div>
 </div>
 
-<!-- ==================== 10 · PHẦN 1B: FEAR -> SOLUTION MAPPING ==================== -->
+<!-- ==================== 10 · PART 1B: FEAR-TO-SOLUTION MAPPING ==================== -->
 <section class="slide">
-  <div class="kicker">Phần 01 <span class="slash"></span> Hóa giải nỗi sợ</div>
-  <h2>Mua bằng "Cảm giác an tâm"</h2>
+  <div class="kicker">Part 01 <span class="slash"></span> Addressing customer fears</div>
+  <h2>Buying a sense of security</h2>
   <div class="map-grid">
     <div class="map-row">
-      <div class="map-left">Sợ hết pin giữa đường</div>
+      <div class="map-left">Fear of running out of battery</div>
       <div class="map-arrow">→</div>
-      <div class="map-right"><span class="big">150.000</span><span class="desc">Cổng sạc phủ khắp nơi</span></div>
+      <div class="map-right"><span class="big">150,000</span><span class="desc">Charging points across the country</span></div>
     </div>
     <div class="map-row">
-      <div class="map-left">Sợ thiếu chỗ sạc</div>
+      <div class="map-left">Fear of too few charging stations</div>
       <div class="map-arrow">→</div>
-      <div class="map-right"><span class="big">2027</span><span class="desc">Độc quyền trạm sạc V-Green</span></div>
+      <div class="map-right"><span class="big">2027</span><span class="desc">Exclusive access to V-Green stations</span></div>
     </div>
     <div class="map-row">
-      <div class="map-left">Nghi ngờ hãng mới</div>
+      <div class="map-left">Doubts about a new brand</div>
       <div class="map-arrow">→</div>
-      <div class="map-right"><span class="big">Vingroup</span><span class="desc">Hiệu ứng hào quang bảo chứng</span></div>
+      <div class="map-right"><span class="big">Vingroup</span><span class="desc">A trusted parent company</span></div>
     </div>
   </div>
 </section>
 <div class="notes" data-notes>
-  <div class="n-head"><span>10 · TV2 — Hóa giải &amp; chuyển TV3</span><span class="n-time">~45 giây</span></div>
+  <div class="n-head"><span>10 · TV2 — Addressing fears &amp; handover to TV3</span><span class="n-time">~45 seconds</span></div>
   <div class="n-body">
-    <p><span class="stage">[Nhìn từng mũi tên trái → phải để nói, không cần thuộc lòng]</span></p>
-    <p>"Đây là cách VinFast <strong>giảm rủi ro trong tâm trí khách hàng</strong>:"</p>
-    <p>"Bạn sợ hết pin? Họ phủ <strong>150.000 cổng sạc</strong> từ Vincom, chung cư tới bãi đỗ xe để bạn thấy đi đâu cũng cắm được. Bạn sợ thiếu trạm? Họ cam kết <strong>độc quyền trạm sạc đến 2027</strong>, tạo cảm giác chỉ khách VinFast mới có đặc quyền này. Bạn nghi ngờ hãng mới? Họ dùng uy tín tập đoàn mẹ <strong>Vingroup</strong> — gọi là <em>hiệu ứng hào quang</em> — để khách tin có 'ông lớn' đứng sau bảo kê."</p>
-    <p>"Tóm lại: khách mua VinFast giai đoạn đầu không phải vì pin mạnh nhất, mà vì <strong>cảm giác an tâm</strong>. Nhưng khi VinFast đưa hàng chục nghìn xe ra chạy taxi Xanh SM, tâm lý này thay đổi ra sao? Mời <strong>[TV3]</strong>!"</p>
+    <p><span class="stage">[Follow each arrow from left to right. You do not need to memorise every word.]</span></p>
+    <p>"This is how VinFast tries to <strong>reduce the risks customers feel</strong>:"</p>
+    <p>"Worried about running out of battery? The company says it has <strong>150,000 charging points</strong> in places such as shopping centres, apartment buildings, and car parks, so customers can feel they can charge in many places. Worried about too few stations? It offers <strong>exclusive access to its charging network until 2027</strong>, which may feel like a special benefit for VinFast owners. Unsure about a new brand? The company benefits from the reputation of its parent company, <strong>Vingroup</strong>. This is known as the <em>halo effect</em>: people may trust a brand because it is linked to a well-known group."</p>
+    <p>"In short, early customers may have chosen VinFast not because it had the best battery, but because it gave them a <strong>sense of security</strong>. But how does this feeling change when tens of thousands of VinFast cars are used as Green SM taxis? Over to <strong>[TV3]</strong>!"</p>
   </div>
 </div>
 
-<!-- ==================== 11 · PHẦN 2A: DUAL FORCE SPLIT ==================== -->
+<!-- ==================== 11 · PART 2A: TWO-SIDED EFFECT ==================== -->
 <section class="slide">
-  <div class="kicker">Phần 02 <span class="slash"></span> Taxi Xanh SM (GSM)</div>
-  <h2>Con dao hai lưỡi về tâm lý</h2>
+  <div class="kicker">Part 02 <span class="slash"></span> Green SM taxis (GSM)</div>
+  <h2>A double-edged effect on customers</h2>
   <div class="split-2">
     <div class="split-box pos">
       <div>
-        <div class="split-tag">▲ Tác động tích cực</div>
-        <div class="split-title">Hiệu ứng đám đông</div>
-        <div class="split-desc">Taxi chạy đầy đường → khách phổ thông tin xe bền, yên tâm mua theo.</div>
+        <div class="split-tag">▲ Positive effect</div>
+        <div class="split-title">Social proof</div>
+        <div class="split-desc">Many taxis on the road → everyday buyers may see the cars as reliable and feel safer buying one.</div>
       </div>
     </div>
     <div class="split-box neg">
       <div>
-        <div class="split-tag">▼ Tác động tiêu cực</div>
-        <div class="split-title">Xung đột hình ảnh</div>
-        <div class="split-desc">Khách mua xe tỷ đồng ngại bị nhầm là tài xế xe dịch vụ.</div>
+        <div class="split-tag">▼ Negative effect</div>
+        <div class="split-title">Image conflict</div>
+        <div class="split-desc">People buying a high-end car may worry that others will mistake them for a taxi driver.</div>
       </div>
     </div>
   </div>
 </section>
 <div class="notes" data-notes>
-  <div class="n-head"><span>11 · TV3 — Con dao hai lưỡi GSM</span><span class="n-time">~50 giây</span></div>
+  <div class="n-head"><span>11 · TV3 — GSM's double-edged effect</span><span class="n-time">~50 seconds</span></div>
   <div class="n-body">
-    <p><span class="stage">[Chỉ tay sang 2 khung Xanh – Đỏ trên màn hình]</span></p>
-    <p>"Ra đường bây giờ, cứ 10 chiếc xe điện đi qua thì phải 6–7 chiếc là taxi Xanh SM. Việc VinFast bán lượng lớn xe cho GSM tạo ra <strong>hai luồng tâm lý trái ngược hoàn toàn</strong>."</p>
-    <p>"<strong>Mặt tích cực — Hiệu ứng đám đông:</strong> Với người mua xe phổ thông, thấy taxi chạy nắng mưa cả ngày mà không hỏng, họ nghĩ ngay: <em>'À, xe này bền, nhiều người chạy thì chắc chắn ổn'</em> — thế là yên tâm mua theo."</p>
-    <p>"<strong>Mặt tiêu cực — Xung đột hình ảnh bản thân:</strong> Với khách có tiền mua dòng cao cấp như VF8, VF9 giá gần cả tỷ, họ mua xe để khẳng định đẳng cấp. Nhưng lái ra đường lại sợ bị nhầm là tài xế công nghệ, nên nhiều người đã chùn bước."</p>
-    <p>"Chưa hết, bán cho taxi còn tạo ra một cái bẫy về giá. Đố cả lớp..."</p>
+    <p><span class="stage">[Point to the green and red sections on the screen.]</span></p>
+    <p>"These days, around six or seven out of every ten electric cars on the road may be Green SM taxis. VinFast's large sales to GSM can create <strong>two very different reactions</strong>."</p>
+    <p>"<strong>On the positive side — social proof:</strong> When everyday buyers see taxis working all day in different weather, they may think, <em>'This car must be reliable. So many people use it, so it should be fine.'</em> This can make them feel more confident about buying one."</p>
+    <p>"<strong>On the negative side — conflict with self-image:</strong> People who can afford a high-end model such as the VF8 or VF9 may want the car to show their status. However, they may worry that people will mistake them for ride-hailing drivers, so some may hesitate to buy."</p>
+    <p>"There is also a pricing trap. Let me ask the class..."</p>
   </div>
 </div>
 
-<!-- ==================== 12 · TƯƠNG TÁC TV3 ==================== -->
+<!-- ==================== 12 · TV3 INTERACTION ==================== -->
 <section class="slide">
-  <div class="kicker">Phần 02 <span class="slash"></span> Đoán số liệu</div>
-  <h2>Giá bán lô cho GSM rẻ hơn bao nhiêu?</h2>
+  <div class="kicker">Part 02 <span class="slash"></span> Guess the figure</div>
+  <h2>How much lower is the bulk price for GSM?</h2>
   <div class="choices">
     <div class="choice">5%</div>
     <div class="choice">10–15%</div>
     <div class="choice">30%</div>
   </div>
-  <button class="reveal-btn" onclick="reveal(this)">Công bố đáp án</button>
+  <button class="reveal-btn" onclick="reveal(this)">Reveal the answer</button>
   <div class="big-number" data-reveal>10–15<span class="unit">%</span></div>
 </section>
 <div class="notes" data-notes>
-  <div class="n-head"><span>12 · TV3 — Tương tác giá GSM</span><span class="n-time">~25 giây</span></div>
+  <div class="n-head"><span>12 · TV3 — GSM pricing question</span><span class="n-time">~25 seconds</span></div>
   <div class="n-body">
-    <p>"Giá VinFast bán lô cho GSM thường thấp hơn giá bán lẻ cho khách cá nhân khoảng bao nhiêu phần trăm? 5%, 10–15% hay 30%?"</p>
-    <p><span class="stage">[Gọi 2 bạn → bấm nút Công bố đáp án]</span></p>
-    <p>"Đáp án là <strong>10 đến 15%</strong>. Và nhìn vào biểu đồ sau, các bạn sẽ thấy cái bẫy tâm lý nằm ở đâu."</p>
+    <p>"How much lower is the bulk price VinFast charges GSM than the retail price for individual customers? 5%, 10–15%, or 30%?"</p>
+    <p><span class="stage">[Ask two students to guess, then click "Reveal the answer".]</span></p>
+    <p>"The answer is <strong>10 to 15%</strong>. The next chart shows how this can create a psychological trap."</p>
   </div>
 </div>
 
-<!-- ==================== 13 · PHẦN 2B: PRICE ANCHOR BAR CHART ==================== -->
+<!-- ==================== 13 · PART 2B: PRICE-ANCHOR BAR CHART ==================== -->
 <section class="slide">
-  <div class="kicker">Phần 02 <span class="slash"></span> Bẫy neo giá (Anchoring)</div>
-  <h2>Khi khách cá nhân thấy mình "mua đắt"</h2>
+  <div class="kicker">Part 02 <span class="slash"></span> Price anchoring</div>
+  <h2>When individual buyers feel they paid too much</h2>
   <div class="bar-chart">
     <div class="bar-item">
-      <div class="bar-label"><span>Giá bán lô cho GSM (Mốc neo trong đầu khách)</span><span>~85–90%</span></div>
+      <div class="bar-label"><span>Bulk price for GSM (the price customers remember)</span><span>~85–90%</span></div>
       <div class="bar-track">
-        <div class="bar-fill gsm">Mốc neo giá thấp</div>
-        <div class="bar-gap">Chênh 10–15%</div>
+        <div class="bar-fill gsm">Lower reference price</div>
+        <div class="bar-gap">10–15% gap</div>
       </div>
     </div>
     <div class="bar-item">
-      <div class="bar-label"><span>Giá bán lẻ tại Showroom cho khách cá nhân</span><span>100%</span></div>
+      <div class="bar-label"><span>Retail price at showrooms for individual buyers</span><span>100%</span></div>
       <div class="bar-track">
-        <div class="bar-fill retail">Bị cảm nhận là "đắt hơn giá trị thật"</div>
+        <div class="bar-fill retail">May feel "more expensive than it is worth"</div>
       </div>
     </div>
   </div>
 </section>
 <div class="notes" data-notes>
-  <div class="n-head"><span>13 · TV3 — Bẫy neo giá &amp; chuyển TV4</span><span class="n-time">~40 giây</span></div>
+  <div class="n-head"><span>13 · TV3 — Price anchoring &amp; handover to TV4</span><span class="n-time">~40 seconds</span></div>
   <div class="n-body">
-    <p><span class="stage">[Chỉ vào khoảng chênh gạch chéo màu đỏ 10–15% trên biểu đồ]</span></p>
-    <p>"Trong tâm lý học, đây là <strong>Bẫy neo giá (Anchoring)</strong>. Khi khách hàng biết doanh nghiệp mua rẻ hơn cả trăm triệu, mức giá thấp ở thanh trên vô tình trở thành <strong>'mốc neo'</strong> trong đầu họ."</p>
-    <p>"Kết quả là khi ra showroom nhìn giá bán lẻ ở thanh dưới, khách cá nhân tự nhiên thấy <strong>mình đang bị mua đắt</strong>, dù thực tế chất lượng xe không đổi."</p>
-    <p>"Dù gặp bài toán khó về hình ảnh và giá như vậy, vì sao VinFast vẫn áp đảo hoàn toàn đối thủ khổng lồ như BYD tại Việt Nam? Mời <strong>[TV4]</strong> giải mã!"</p>
+    <p><span class="stage">[Point to the red, striped 10–15% price gap in the chart.]</span></p>
+    <p>"In psychology, this is called <strong>price anchoring</strong>. When customers learn that a company buys cars at a much lower price, that lower price can become a <strong>reference point</strong> in their minds."</p>
+    <p>"As a result, when individual customers see the higher retail price in a showroom, they may feel that <strong>they are paying too much</strong>, even though the car's quality has not changed."</p>
+    <p>"Despite these challenges with price and brand image, why has VinFast done so well against a global competitor like BYD in Vietnam? <strong>[TV4]</strong> will explain!"</p>
   </div>
 </div>
 
-<!-- ==================== 14 · TƯƠNG TÁC TV4 ==================== -->
+<!-- ==================== 14 · TV4 INTERACTION ==================== -->
 <section class="slide">
-  <div class="kicker">Phần 03 <span class="slash"></span> Đoán số liệu</div>
-  <h2>Thị phần xe điện VinFast tại Việt Nam?</h2>
+  <div class="kicker">Part 03 <span class="slash"></span> Guess the figure</div>
+  <h2>What is VinFast's share of Vietnam's electric car market?</h2>
   <div class="choices">
     <div class="choice">~30%</div>
     <div class="choice">~60%</div>
     <div class="choice">~90%+</div>
   </div>
-  <button class="reveal-btn" onclick="reveal(this)">Công bố đáp án</button>
+  <button class="reveal-btn" onclick="reveal(this)">Reveal the answer</button>
   <div class="big-number" data-reveal>~90<span class="unit">%+</span></div>
 </section>
 <div class="notes" data-notes>
-  <div class="n-head"><span>14 · TV4 — Tương tác thị phần</span><span class="n-time">~25 giây</span></div>
+  <div class="n-head"><span>14 · TV4 — Market-share question</span><span class="n-time">~25 seconds</span></div>
   <div class="n-body">
-    <p>"Trước khi so sánh với BYD, đố cả lớp VinFast đang chiếm khoảng bao nhiêu phần trăm thị phần ô tô điện tại Việt Nam? 30%, 60% hay trên 90%?"</p>
-    <p><span class="stage">[Gọi 2 bạn → bấm Công bố đáp án]</span></p>
-    <p>"Gần như tuyệt đối — <strong>khoảng 90% trở lên</strong>. Làm sao họ đánh bại được ông trùm xe điện thế giới ngay trên sân nhà?"</p>
+    <p>"Before we compare VinFast with BYD, guess what share of Vietnam's electric car market VinFast has. Is it 30%, 60%, or over 90%?"</p>
+    <p><span class="stage">[Ask two students to guess, then reveal the answer.]</span></p>
+    <p>"It is almost all of the market — <strong>around 90% or more</strong>. How did VinFast outperform a global electric car leader in its home market?"</p>
   </div>
 </div>
 
-<!-- ==================== 15 · PHẦN 3A: HEAD-TO-HEAD BATTLE INFOGRAPHIC ==================== -->
+<!-- ==================== 15 · PART 3A: VINFAST VS BYD INFOGRAPHIC ==================== -->
 <section class="slide">
-  <div class="kicker">Phần 03 <span class="slash"></span> VinFast vs. BYD</div>
-  <h2>Cảm xúc thắng thông số</h2>
+  <div class="kicker">Part 03 <span class="slash"></span> VinFast vs. BYD</div>
+  <h2>Emotion over specifications</h2>
   <div class="split-2">
     <div class="split-box dark-vs">
       <div>
-        <div class="split-tag">Đối thủ toàn cầu</div>
+        <div class="split-tag">Global competitor</div>
         <div class="split-title">BYD</div>
         <ul class="split-bullets">
-          <li>Mạnh công nghệ pin &amp; thông số</li>
-          <li>Vướng định kiến hàng Trung Quốc</li>
-          <li>Thiếu mạng lưới trạm sạc phủ rộng</li>
+          <li>Strong battery technology and specifications</li>
+          <li>Faces concerns about Chinese products</li>
+          <li>Has a less extensive charging network</li>
         </ul>
       </div>
     </div>
     <div class="split-box gold-vs">
       <div>
-        <div class="split-tag">3 vũ khí tâm lý</div>
+        <div class="split-tag">Three psychological tools</div>
         <div class="split-title">VinFast</div>
         <ul class="split-bullets">
-          <li>Tự hào thương hiệu Việt</li>
-          <li>FOMO: ưu đãi &amp; sạc miễn phí có hạn</li>
-          <li>Bán câu chuyện "Tiên phong công nghệ"</li>
+          <li>Pride in a Vietnamese brand</li>
+          <li>FOMO: limited offers and free charging</li>
+          <li>A story of being a technology pioneer</li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 <div class="notes" data-notes>
-  <div class="n-head"><span>15 · TV4 — VinFast vs BYD</span><span class="n-time">~55 giây</span></div>
+  <div class="n-head"><span>15 · TV4 — VinFast vs BYD</span><span class="n-time">~55 seconds</span></div>
   <div class="n-body">
-    <p><span class="stage">[Chỉ cột trái BYD → rồi nhấn mạnh 3 ý cột phải VinFast]</span></p>
-    <p>"Ai cũng biết <strong>BYD</strong> là ông trùm xe điện thế giới, công nghệ pin cực mạnh. Vậy vì sao vào Việt Nam họ vẫn chật vật trước VinFast? Vì VinFast đánh trúng <strong>3 vũ khí tâm lý</strong>:"</p>
-    <p>"Một — <strong>Tâm lý xuất xứ:</strong> VinFast khơi gợi niềm tự hào hàng Việt, đồng thời hưởng lợi từ tâm lý vẫn còn dè chừng xe Trung Quốc của số đông người tiêu dùng trong nước. Hai — <strong>Tạo sự khan hiếm và FOMO:</strong> hết ưu đãi đặt cọc sớm, lại đến miễn phí sạc pin có thời hạn, khiến khách sợ lỡ cơ hội và chốt đơn rất nhanh. Ba — <strong>Neo cảm xúc:</strong> thay vì chỉ so kè mã lực, VinFast bán câu chuyện <em>'người tiên phong công nghệ Việt'</em>."</p>
+    <p><span class="stage">[Point to BYD on the left, then highlight the three points about VinFast on the right.]</span></p>
+    <p>"Most people know <strong>BYD</strong> as a global leader in electric cars, with strong battery technology. So why has it found the Vietnamese market challenging? VinFast has appealed to customers in <strong>three psychological ways</strong>:"</p>
+    <p>"First, <strong>country-of-origin feelings:</strong> VinFast builds pride in a Vietnamese brand, while some local customers remain cautious about Chinese products. Second, <strong>scarcity and FOMO:</strong> early-buyer offers and free charging for a limited time may make customers worry about missing out and encourage them to decide quickly. Third, <strong>emotional positioning:</strong> instead of only comparing engine power, VinFast presents itself as <em>'a Vietnamese technology pioneer.'</em>"</p>
   </div>
 </div>
 
-<!-- ==================== 16 · PHẦN 3B: EMOTION -> LOGIC FLOW ==================== -->
-<section class="slide dark">
-  <div class="kicker">Phần 03 <span class="slash"></span> Quy luật tâm lý</div>
-  <h2>Quyết định mua hàng diễn ra thế nào?</h2>
+<!-- ==================== 16 · PART 3B: EMOTION-TO-LOGIC FLOW ==================== -->
+<section class="slide">
+  <div class="kicker">Part 03 <span class="slash"></span> A common decision pattern</div>
+  <h2>How do people make buying decisions?</h2>
   <div class="flow">
     <div class="flow-node">
-      <div class="f-kicker">Bước 01 · Kích hoạt</div>
-      <div class="f-main">Cảm xúc</div>
-      <div class="f-sub">Tự hào · An tâm · FOMO</div>
+      <div class="f-kicker">Step 01 · First response</div>
+      <div class="f-main">Emotion</div>
+      <div class="f-sub">Pride · Security · FOMO</div>
     </div>
     <div class="flow-arrow">→</div>
     <div class="flow-node">
-      <div class="f-kicker">Bước 02 · Hợp lý hóa</div>
-      <div class="f-main">Lý trí</div>
-      <div class="f-sub">Tìm thông số để bảo vệ lựa chọn</div>
+      <div class="f-kicker">Step 02 · Justification</div>
+      <div class="f-main">Reason</div>
+      <div class="f-sub">Looking for facts to support the choice</div>
     </div>
   </div>
 </section>
 <div class="notes" data-notes>
-  <div class="n-head"><span>16 · TV4 — Câu chốt &amp; chuyển TV5</span><span class="n-time">~25 giây</span></div>
+  <div class="n-head"><span>16 · TV4 — Key point &amp; handover to TV5</span><span class="n-time">~25 seconds</span></div>
   <div class="n-body">
-    <p><span class="stage">[Giọng chậm, nhấn mạnh 2 bước trên màn hình]</span></p>
-    <p>"Tất cả gói gọn trong quy luật này: <strong>Khách hàng mua bằng cảm xúc, sau đó mới đi tìm thông số để biện minh rằng quyết định của mình là đúng.</strong>"</p>
-    <p>"Nhưng cảm xúc có phải lúc nào cũng hiệu nghiệm không? Khi nào thì chính những chiến lược này lại phản tác dụng? Mời <strong>[TV5]</strong>!"</p>
+    <p><span class="stage">[Speak slowly and emphasise the two steps on the screen.]</span></p>
+    <p>"This can be summed up in one idea: <strong>customers often make a choice based on emotion, then look for facts to support that choice.</strong>"</p>
+    <p>"But do emotional appeals always work? When can these strategies backfire? Over to <strong>[TV5]</strong>!"</p>
   </div>
 </div>
 
-<!-- ==================== 17 · TƯƠNG TÁC TV5 ==================== -->
+<!-- ==================== 17 · TV5 INTERACTION ==================== -->
 <section class="slide">
-  <div class="kicker">Phần 04 <span class="slash"></span> Đoán số liệu</div>
-  <h2>Bao nhiêu % khách hàng vẫn lo ngại về pin?</h2>
+  <div class="kicker">Part 04 <span class="slash"></span> Guess the figure</div>
+  <h2>What percentage of customers still worry about batteries?</h2>
   <div class="choices">
     <div class="choice">20%</div>
     <div class="choice">45%</div>
     <div class="choice">~70%</div>
   </div>
-  <button class="reveal-btn" onclick="reveal(this)">Công bố đáp án</button>
+  <button class="reveal-btn" onclick="reveal(this)">Reveal the answer</button>
   <div class="big-number" data-reveal>~70<span class="unit">%</span></div>
 </section>
 <div class="notes" data-notes>
-  <div class="n-head"><span>17 · TV5 — Tương tác nỗi lo pin</span><span class="n-time">~25 giây</span></div>
+  <div class="n-head"><span>17 · TV5 — Battery concerns question</span><span class="n-time">~25 seconds</span></div>
   <div class="n-body">
-    <p>"Dù marketing rất rầm rộ, theo các khảo sát thị trường, khoảng bao nhiêu phần trăm người tiêu dùng vẫn còn lo ngại về pin và chi phí thay pin xe điện? 20%, 45% hay 70%?"</p>
-    <p><span class="stage">[Gọi 2 bạn → bấm Công bố đáp án]</span></p>
-    <p>"Con số vẫn lên tới <strong>70%</strong>. Điều này cho thấy cảm xúc chỉ là bước mở đầu — nếu làm thiếu khéo léo, chiến lược sẽ gãy ngay lập tức."</p>
+    <p>"Despite strong marketing, market surveys suggest that many consumers are still concerned about electric car batteries and replacement costs. What percentage do you think it is: 20%, 45%, or 70%?"</p>
+    <p><span class="stage">[Ask two students to guess, then reveal the answer.]</span></p>
+    <p>"The figure is still as high as <strong>70%</strong>. This shows that emotion is only the first step. If a strategy is not handled well, it can quickly fail."</p>
   </div>
 </div>
 
-<!-- ==================== 18 · PHẦN 4A: 3-PILLAR CRACK INFOGRAPHIC ==================== -->
+<!-- ==================== 18 · PART 4A: THREE PSYCHOLOGICAL BREAKING POINTS ==================== -->
 <section class="slide">
-  <div class="kicker">Phần 04 <span class="slash"></span> Khi chiến lược phản tác dụng</div>
-  <h2>3 điểm gãy tâm lý</h2>
+  <div class="kicker">Part 04 <span class="slash"></span> When strategies backfire</div>
+  <h2>Three psychological breaking points</h2>
   <div class="cards-3">
     <div class="card warn">
       <div class="card-icon">
         <svg viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
       </div>
-      <div class="c-title">Nghi ngờ niềm tin</div>
-      <div class="c-sub">Bán nội bộ cho GSM nhiều → hoài nghi nhu cầu thật</div>
+      <div class="c-title">Loss of trust</div>
+      <div class="c-sub">Large sales to GSM may raise doubts about real customer demand</div>
     </div>
     <div class="card warn">
       <div class="card-icon">
         <svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
       </div>
-      <div class="c-title">Cảm giác bất công</div>
-      <div class="c-sub">Giảm giá &amp; đổi chính sách pin → khách mua sớm hụt hẫng</div>
+      <div class="c-title">A sense of unfairness</div>
+      <div class="c-sub">Price cuts or battery-policy changes may disappoint early buyers</div>
     </div>
     <div class="card warn">
       <div class="card-icon">
         <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
       </div>
-      <div class="c-title">Quá tải lựa chọn</div>
-      <div class="c-sub">Quá nhiều dòng &amp; gói pin → rối thông tin, trì hoãn mua</div>
+      <div class="c-title">Too many choices</div>
+      <div class="c-sub">Many models and battery plans can confuse buyers and delay a decision</div>
     </div>
   </div>
 </section>
 <div class="notes" data-notes>
-  <div class="n-head"><span>18 · TV5 — Ba điểm gãy tâm lý</span><span class="n-time">~55 giây</span></div>
+  <div class="n-head"><span>18 · TV5 — Three psychological breaking points</span><span class="n-time">~55 seconds</span></div>
   <div class="n-body">
-    <p><span class="stage">[Chỉ lần lượt 3 thẻ cảnh báo trên màn hình]</span></p>
-    <p>"Chiến lược tâm lý của VinFast dễ bị phản tác dụng ở <strong>3 điểm gãy</strong>:"</p>
-    <p>"Thứ nhất — <strong>Nghi ngờ về niềm tin:</strong> Khi doanh số bán cho công ty cùng hệ sinh thái như GSM chiếm tỷ trọng lớn, khách hàng bắt đầu đặt dấu hỏi: <em>'Xe bán chạy là do người dân thích thật, hay do tự bán cho nhau?'</em>."</p>
-    <p>"Thứ hai — <strong>Cảm giác bị đối xử bất công:</strong> Những khách tiên phong mua xe đợt đầu với giá cao, vài tháng sau thấy hãng giảm giá mạnh hoặc thay đổi chính sách thuê pin. Họ dễ hụt hẫng, cảm thấy mình như 'chuột bạch'."</p>
-    <p>"Thứ ba — <strong>Quá tải lựa chọn:</strong> Quá nhiều dòng xe từ VF3 đến VF9, rồi bài toán mua pin hay thuê pin đổi liên tục khiến người mua mới bị rối và chọn cách... <em>'thôi, đợi thêm xem sao'</em>."</p>
+    <p><span class="stage">[Point to each of the three warning cards.]</span></p>
+    <p>"VinFast's psychological strategies may backfire in <strong>three ways</strong>:"</p>
+    <p>"First, <strong>loss of trust:</strong> When a large share of sales goes to a company in the same business group, such as GSM, customers may ask: <em>'Are these cars selling because people really want them, or is the group selling to itself?'</em>"</p>
+    <p>"Second, <strong>a sense of unfairness:</strong> Early customers may pay a higher price, then see major discounts or changes to battery-rental policies a few months later. They may feel disappointed or feel like they were used as 'test customers'."</p>
+    <p>"Third, <strong>too many choices:</strong> There are many models, from the VF3 to the VF9. Battery purchase and rental plans may also change. New buyers can feel confused and decide, <em>'Maybe I should wait and see.'</em>"</p>
   </div>
 </div>
 
-<!-- ==================== 19 · PHẦN 4B: CAUSE -> EFFECT FLOW ==================== -->
+<!-- ==================== 19 · PART 4B: CAUSE-AND-EFFECT FLOW ==================== -->
 <section class="slide">
-  <div class="kicker">Phần 04 <span class="slash"></span> Hệ quả</div>
-  <h2>Thiếu nhất quán = Mất niềm tin</h2>
+  <div class="kicker">Part 04 <span class="slash"></span> The result</div>
+  <h2>Inconsistency leads to lost trust</h2>
   <div class="flow">
     <div class="flow-node">
-      <div class="f-kicker">Ngắn hạn</div>
-      <div class="f-main">Chiêu thức mạnh</div>
-      <div class="f-sub">Kéo khách chốt đơn nhanh</div>
+      <div class="f-kicker">Short term</div>
+      <div class="f-main">Strong tactics</div>
+      <div class="f-sub">Encourage customers to buy quickly</div>
     </div>
     <div class="flow-arrow">→</div>
     <div class="flow-node" style="border-top:4px solid var(--accent-neg)">
-      <div class="f-kicker" style="color:var(--accent-neg)">Thiếu minh bạch</div>
-      <div class="f-main">Khách hụt hẫng</div>
-      <div class="f-sub">Bào mòn uy tín dài hạn</div>
+      <div class="f-kicker" style="color:var(--accent-neg)">Lack of transparency</div>
+      <div class="f-main">Disappointed customers</div>
+      <div class="f-sub">Weakens the brand's reputation over time</div>
     </div>
   </div>
 </section>
 <div class="notes" data-notes>
-  <div class="n-head"><span>19 · TV5 — Chốt &amp; chuyển TV6</span><span class="n-time">~25 giây</span></div>
+  <div class="n-head"><span>19 · TV5 — Key message &amp; handover to TV6</span><span class="n-time">~25 seconds</span></div>
   <div class="n-body">
-    <p>"Bài học ở đây rất rõ: chiêu thức tâm lý có thể kéo khách vào showroom, nhưng <strong>nếu thiếu sự nhất quán và minh bạch, thương hiệu sẽ mất đi niềm tin dài hạn</strong>."</p>
-    <p>"Vậy từ câu chuyện của VinFast, doanh nghiệp rút ra được bài học gì? Mời <strong>[TV6]</strong> tổng kết Phần 5!"</p>
+    <p>"The lesson is clear: psychological tactics can bring customers into a showroom, but <strong>a lack of consistency and transparency can damage trust in the long term</strong>."</p>
+    <p>"So, what can businesses learn from VinFast's experience? I invite <strong>[TV6]</strong> to sum up Part 5!"</p>
   </div>
 </div>
 
-<!-- ==================== 20 · PHẦN 5A: 3 GOLDEN PILLARS ==================== -->
+<!-- ==================== 20 · PART 5A: THREE MANAGEMENT LESSONS ==================== -->
 <section class="slide">
-  <div class="kicker">Phần 05 <span class="slash"></span> Bài học quản trị</div>
-  <h2>3 nguyên tắc tâm lý mua sắm</h2>
+  <div class="kicker">Part 05 <span class="slash"></span> Management lessons</div>
+  <h2>Three principles of shopping psychology</h2>
   <div class="cards-3">
     <div class="card gold">
       <div class="c-num">01</div>
-      <div class="c-title">Cảm xúc &amp; Lý trí</div>
-      <div class="c-sub">Cảm xúc giúp mở ví · Chất lượng giữ khách ở lại</div>
+      <div class="c-title">Emotion &amp; reason</div>
+      <div class="c-sub">Emotion may open the wallet · Quality keeps customers</div>
     </div>
     <div class="card gold">
       <div class="c-num">02</div>
-      <div class="c-title">Bảo vệ niềm tin</div>
-      <div class="c-sub">Không đánh đổi uy tín dài hạn lấy doanh số ngắn hạn</div>
+      <div class="c-title">Protect trust</div>
+      <div class="c-sub">Do not trade a strong reputation for short-term sales</div>
     </div>
     <div class="card gold">
       <div class="c-num">03</div>
-      <div class="c-title">Định vị tâm trí</div>
-      <div class="c-sub">Cảm nhận thương hiệu quan trọng hơn bảng thông số</div>
+      <div class="c-title">Brand positioning</div>
+      <div class="c-sub">How people see a brand can matter more than its specifications</div>
     </div>
   </div>
 </section>
 <div class="notes" data-notes>
-  <div class="n-head"><span>20 · TV6 — Ba bài học quản trị</span><span class="n-time">~65 giây</span></div>
+  <div class="n-head"><span>20 · TV6 — Three management lessons</span><span class="n-time">~65 seconds</span></div>
   <div class="n-body">
-    <p><span class="stage">[Chỉ lần lượt 3 cột 01 – 02 – 03 trên màn hình]</span></p>
-    <p>"Khép lại bài phân tích, nhóm mình đúc kết <strong>3 nguyên tắc cốt lõi</strong> về tâm lý mua sắm mà bất kỳ thương hiệu nào cũng cần nhớ:"</p>
-    <p>"<strong>Một — Cân bằng cảm xúc và lý trí:</strong> Cảm xúc giúp khách mở ví, nhưng chất lượng thật và chi phí sử dụng mới là thứ giữ họ không hối hận."</p>
-    <p>"<strong>Hai — Bảo vệ niềm tin thương hiệu:</strong> Niềm tin mất nhiều năm để xây, nhưng chỉ cần vài chính sách giá thiếu nhất quán là đủ làm tổn thương những khách hàng trung thành nhất."</p>
-    <p>"<strong>Ba — Định vị trong tâm trí quan trọng hơn thông số:</strong> Khách hàng hiếm khi nhớ hết bảng thông số kỹ thuật, nhưng họ sẽ nhớ mãi cảm giác thương hiệu đó mang lại là 'xe dịch vụ' hay 'xe đẳng cấp'."</p>
+    <p><span class="stage">[Point to the three columns, from 01 to 03.]</span></p>
+    <p>"To close our analysis, we have identified <strong>three key principles</strong> of shopping psychology that every brand should remember:"</p>
+    <p>"<strong>First — balance emotion and reason:</strong> Emotion may encourage customers to buy, but product quality and running costs help them feel satisfied with their decision."</p>
+    <p>"<strong>Second — protect brand trust:</strong> Trust takes years to build, but inconsistent pricing can quickly disappoint even loyal customers."</p>
+    <p>"<strong>Third — brand image can matter more than specifications:</strong> Customers may not remember every technical detail, but they will remember whether a brand makes them think of a service car or a prestigious car."</p>
   </div>
 </div>
 
-<!-- ==================== 21 · PHẦN 5B + Q&A ==================== -->
-<section class="slide dark">
-  <div class="kicker">Thảo luận &amp; Q&amp;A</div>
-  <h1>Làm gì trong 12 tháng tới để<br>tách hẳn hình ảnh "xe taxi"?</h1>
+<!-- ==================== 21 · DISCUSSION + Q&A ==================== -->
+<section class="slide">
+  <div class="kicker">Discussion &amp; Q&amp;A</div>
+  <h1>How can VinFast move beyond<br>its "taxi" image in the next 12 months?</h1>
   <div class="lead-rule"></div>
-  <p class="muted">Cảm ơn thầy/cô và cả lớp đã lắng nghe　·　Mời đặt câu hỏi</p>
+  <p class="muted">Thank you for listening　·　Questions are welcome</p>
 </section>
 <div class="notes" data-notes>
-  <div class="n-head"><span>21 · TV6 kết &amp; TV1 điều phối Q&amp;A</span><span class="n-time">~3 phút</span></div>
+  <div class="n-head"><span>21 · TV6 closing, TV7 discussion &amp; TV1 Q&amp;A host</span><span class="n-time">~3 minutes</span></div>
   <div class="n-body">
-    <p><strong>[TV6]:</strong> "Trước khi kết thúc, nhóm mình muốn gửi lại cả lớp một câu hỏi mở: <strong>Nếu là giám đốc marketing của VinFast, bạn sẽ làm gì trong 12 tháng tới để tách hẳn hình ảnh 'xe taxi' và lấy lại niềm tin của khách hàng cá nhân?</strong>"</p>
-    <p>"Cảm ơn thầy/cô và cả lớp đã lắng nghe! Mời bạn <strong>[TV1]</strong> điều phối phần Q&amp;A và tổng kết điểm cộng cho các bạn ạ."</p>
-    <p><strong>[TV1 điều phối Q&amp;A — Bảng phân công trả lời dự phòng]:</strong><br>
-    • V-Green mở cửa cho đối thủ sau 2027, VinFast mất gì? → <strong>TV2</strong><br>
-    • Vì sao VinFast không làm giống Tesla (định vị cao cấp ngay từ đầu)? → <strong>TV3</strong><br>
-    • Bạn có sẵn sàng mua VinFast không? Yếu tố tâm lý nào mạnh nhất? → <strong>TV4</strong><br>
-    • Rủi ro lớn nhất khi phụ thuộc GSM là gì? → <strong>TV5</strong><br>
-    • VinFast nên làm gì để thoát hình ảnh "xe taxi"? → <strong>TV6</strong></p>
-    <p><span class="stage">[Cuối giờ: TV1 nhờ bạn support đọc tên các bạn được cộng điểm ở phần Lead-in, cả nhóm đứng lên cúi chào.]</span></p>
+    <p><strong>[TV6]:</strong> "We have seen several points where these strategies can fail. The final lesson is that a brand needs to balance emotion, product quality, and trust. Thank you, teacher and everyone, for listening to our presentation."</p>
+    <p><strong>[TV7]:</strong> "To finish, we would like to ask the class an open question: <strong>If you were VinFast's marketing director, what would you do over the next 12 months to move beyond its 'taxi' image and rebuild trust among individual customers?</strong>"</p>
+    <p>"Thank you for listening! I now invite <strong>[TV1]</strong> to host the Q&amp;A and announce the bonus points."</p>
+    <p><strong>[TV1 hosts the Q&amp;A — suggested questions and speakers]:</strong><br>
+    • What could VinFast lose if V-Green opens its network to competitors after 2027? → <strong>TV2</strong><br>
+    • Why doesn't VinFast follow Tesla's approach and start with a premium position? → <strong>TV3</strong><br>
+    • Would you consider buying a VinFast car? Which psychological factor matters most to you? → <strong>TV4</strong><br>
+    • What is the biggest risk of relying on GSM? → <strong>TV5</strong><br>
+    • What should VinFast do to move beyond its "taxi" image? → <strong>TV6</strong></p>
+    <p><span class="stage">[At the end, TV1 asks the assistant to read out the names of students who earned bonus points during the lead-in. The whole group stands and bows.]</span></p>
   </div>
 </div>
 
-<div class="counter" id="counter">01 / 21</div>
-<div class="nav">
-  <button id="prev" onclick="go(-1)" aria-label="Trước">←</button>
-  <button id="next" onclick="go(1)" aria-label="Sau">→</button>
-</div>
+<!-- <div class="counter" id="counter">01 / 21</div> -->
+<!-- <div class="nav">
+  <button id="prev" onclick="go(-1)" aria-label="Previous">←</button>
+  <button id="next" onclick="go(1)" aria-label="Next">→</button>
+</div> -->
 <button class="notes-toggle" id="notesToggle" onclick="toggleNotes()">Notes · S</button>
 </div>
 
@@ -885,7 +888,7 @@
   function toggleNotes(){
     notesOpen = !notesOpen;
     notesToggle.classList.toggle('on', notesOpen);
-    notesToggle.textContent = notesOpen ? 'Ẩn Notes · S' : 'Notes · S';
+    notesToggle.textContent = notesOpen ? 'Hide Notes · S' : 'Notes · S';
     render();
   }
   window.toggleNotes = toggleNotes;
